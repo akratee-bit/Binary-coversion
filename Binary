@@ -1,0 +1,11 @@
+decimal_num = int(input("Enter a decimal number:"))
+if decimal_num == 0:
+    binary_num = "0"
+else:
+    binary_num = ""
+    num = binary_num
+    while num>0:
+        remainder = num%2
+        binary_num = str(remainder) + binary_num
+        num = num//2
+        print(binary_num)
